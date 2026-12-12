@@ -1,0 +1,29 @@
+{
+  "Analcime": {
+    "text prompt": "Characterized by a smooth plateau near the visible region, the spectrum shows a 1.91 µm absorption twice as deep as the weaker 1.39 µm trough."
+  },
+  "Bassanite": {
+    "text prompt": "Displaying a sharp hydration feature, the spectrum contains a 1.75 µm notch deeper than the adjacent 2.10 µm decline, creating an asymmetric tail."
+  },
+  "High-Ca Pyroxene": {
+    "text prompt": "The reflectance forms a rounded hump before a steep plunge, with the 2.40 µm drop remaining sharper than the shallower 2.30 µm feature."
+  },
+  "Illite/Muscovite": {
+    "text prompt": "A dominant spectral pattern exhibits a V-shaped notch at 2.35 µm that is twice as deep as the subtle 2.20 µm depression."
+  },
+  "Low-Ca Pyroxene": {
+    "text prompt": "With a prominent absorption structure, the spectrum reveals a narrow 2.25 µm trough sharper than the broader 1.90 µm valley."
+  },
+  "Mg-Smectite": {
+    "text prompt": "Characterized by a curved descent, the reflectance shows a 2.30 µm feature deeper than the 1.90 µm band with a distinct asymmetric tail."
+  },
+  "Monohydrated sulfate": {
+    "text prompt": "Displaying a flat plateau followed by absorption, the spectrum presents the 2.10 µm notch as sharper and deeper than the nearby 1.90 µm trough."
+  },
+  "Plagioclase": {
+    "text prompt": "The reflectance highlights a steep plunge near 2.20 µm, where the primary notch is twice as deep as the secondary 1.90 µm feature."
+  },
+  "Prehnite": {
+    "text prompt": "A dominant spectral signature contains a rounded hump and a narrow V-shaped notch, with the longer wavelength dip sharper than the shorter wavelength depression."
+  }
+}

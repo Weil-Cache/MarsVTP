@@ -1,0 +1,202 @@
+{
+  "dataset": {
+    "name": "Utopia",
+    "dataroot": "datasets",
+    "img": "Utopia.mat",
+    "gt": "Utopia_gt.mat",
+    "class_labels": {
+      "Analcime": 1,
+      "Bassanite": 2,
+      "High-Ca Pyroxene": 3,
+      "Illite/Muscovite": 4,
+      "Low-Ca Pyroxene": 5,
+      "Mg-Smectite": 6,
+      "Monohydrated sulfate": 7,
+      "Plagioclase": 8,
+      "Prehnite": 9
+    },
+    "train_num": 2,
+    "patch_size": 11,
+    "batch_size": 128,
+    "num_workers": 4,
+    "pin_memory": true,
+    "flip_augmentation": false,
+    "radiation_augmentation": false,
+    "mixture_augmentation": false
+  },
+  "text": {
+    "attribute_path": "attributes/Utopia_class_attributes.json",
+    "pretrain_loc": "pretrained/ViT-L-14.pt",
+    "encode_device": "cpu",
+    "only_name": false
+  },
+  "model": {
+    "embedding_dim": 128,
+    "visual_hidden_dim": 64,
+    "num_endmembers": 12,
+    "abundance_hidden_dim": 64,
+    "temperature": 0.07,
+    "alignment_temperature": 0.07,
+    "detach_abundance_for_classifier": true,
+    "tangent_abundance_fusion": true,
+    "abundance_discriminability_temperature": 0.07,
+    "abundance_gate_strength": 1.0
+  },
+  "probabilistic_abundance": {
+    "enabled": false,
+    "kappa_min": 0.001,
+    "kappa_max": 1000.0,
+    "alpha_eps": 1e-06,
+    "initial_kappa": 20.0,
+    "prior_concentration": 1.0,
+    "kl_weight": 0.0001,
+    "kl_warmup_epochs": 20,
+    "kappa_reg_weight": 0.0001,
+    "kappa_target": 20.0,
+    "uncertainty_rank_weight": 0.0005
+  },
+  "endmember_library": {
+    "root": "data/crism_mica/raw",
+    "wavelength_path": "data/wavelengths/utopia_wavelengths.npy",
+    "wavelength_unit": "um",
+    "mu0": 0.5,
+    "mu": 0.5,
+    "inverse_margin": 0.0001,
+    "endmembers": [
+      {
+        "label": "Analcime",
+        "spectrum": "analcime",
+        "role": "target"
+      },
+      {
+        "label": "Bassanite",
+        "spectrum": "bassanite",
+        "role": "target"
+      },
+      {
+        "label": "High-Ca Pyroxene",
+        "spectrum": "hcp",
+        "role": "target"
+      },
+      {
+        "label": "Illite/Muscovite",
+        "spectrum": "illite_muscovite",
+        "role": "target"
+      },
+      {
+        "label": "Low-Ca Pyroxene",
+        "spectrum": "lcp",
+        "role": "target"
+      },
+      {
+        "label": "Mg-Smectite",
+        "spectrum": "mg_smectite",
+        "role": "target"
+      },
+      {
+        "label": "Monohydrated sulfate",
+        "spectrum": "mono_hyd_sulf",
+        "role": "target"
+      },
+      {
+        "label": "Plagioclase",
+        "spectrum": "plagioclase",
+        "role": "target"
+      },
+      {
+        "label": "Prehnite",
+        "spectrum": "prehnite",
+        "role": "target"
+      },
+      {
+        "label": "Mg-Olivine",
+        "spectrum": "mg_olivine",
+        "role": "interference"
+      },
+      {
+        "label": "Al-Smectite",
+        "spectrum": "al_smectite",
+        "role": "interference"
+      },
+      {
+        "label": "Polyhydrated sulfate",
+        "spectrum": "poly_hyd_sulf",
+        "role": "interference"
+      }
+    ]
+  },
+  "loss": {
+    "lambda_hapke": 1.0,
+    "lambda_align": 0.0,
+    "lambda_relation_distill": 0.0,
+    "lambda_recon": 1.0,
+    "lambda_sam": 0.1,
+    "lambda_endmember_anchor": 0.0
+  },
+  "visualization": {
+    "unmixing_crop_size": 64,
+    "full_unmix_panel_size": 96,
+    "endmember_plot_width": 520,
+    "endmember_plot_height": 280,
+    "class_colors": {
+      "Analcime": [
+        230,
+        25,
+        75
+      ],
+      "Bassanite": [
+        60,
+        180,
+        75
+      ],
+      "High-Ca Pyroxene": [
+        255,
+        225,
+        25
+      ],
+      "Illite/Muscovite": [
+        0,
+        130,
+        200
+      ],
+      "Low-Ca Pyroxene": [
+        245,
+        130,
+        48
+      ],
+      "Mg-Smectite": [
+        145,
+        30,
+        180
+      ],
+      "Monohydrated sulfate": [
+        70,
+        240,
+        240
+      ],
+      "Plagioclase": [
+        240,
+        50,
+        230
+      ],
+      "Prehnite": [
+        210,
+        245,
+        60
+      ]
+    }
+  },
+  "training": {
+    "device": "cuda:0",
+    "random_seed": 48,
+    "hapke_warmup_epochs": 100,
+    "classification_epochs": 200,
+    "joint_refinement_epochs": 0,
+    "eval_every": 50,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "prototype_momentum": 0.9,
+    "results_dir": "Results",
+    "checkpoint_every": 20
+  }
+}

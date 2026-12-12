@@ -1,0 +1,29 @@
+{
+  "Fe-Olivine": {
+    "text prompt": "Characterized by a sharp 1.05 µm absorption with a steep plunge twice as deep as the neighboring 2.00 µm trough, forming an asymmetric spectral tail."
+  },
+  "Epidote": {
+    "text prompt": "Displaying a rounded 1.49 µm hump followed by a V-shaped 2.25 µm notch that is sharper and deeper than the adjacent 2.35 µm feature."
+  },
+  "Chlorite": {
+    "text prompt": "The reflectance shows a narrow 2.33 µm V-shaped notch, three times deeper than the shallow 2.20 µm depression, with a distinct asymmetric tail."
+  },
+  "Bassanite": {
+    "text prompt": "A dominant plateau near 1.75 µm contrasts with a steep 2.48 µm plunge that is significantly deeper than the weak 2.10 µm feature."
+  },
+  "Illite/Muscovite": {
+    "text prompt": "Unlike talc, the spectrum contains a sharp 2.35 µm notch rather than a rounded one, with the 2.25 µm absorption shallower than the main feature."
+  },
+  "Mg-Carbonate": {
+    "text prompt": "With a prominent 2.30 µm trough, the spectral shape exhibits a V-shaped notch that is twice as deep as the neighboring 2.10 µm absorption."
+  },
+  "Plagioclase": {
+    "text prompt": "Characterized by a smooth plateau and a narrow 1.30 µm dip that is shallower than the stronger 2.20 µm absorption, creating an asymmetric profile."
+  },
+  "Prehnite": {
+    "text prompt": "Displaying a rounded hump near 1.55 µm and a steep 2.30 µm plunge that is sharper than the weaker 2.50 µm feature."
+  },
+  "Serpentine": {
+    "text prompt": "The reflectance presents a V-shaped 2.32 µm notch that is substantially deeper than the 2.12 µm band, accompanied by a sharp asymmetric tail."
+  }
+}

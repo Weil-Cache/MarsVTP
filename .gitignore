@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+datasets/
+pretrained/
+Results/*
+!Results/Checkpoints/
+Results/Checkpoints/*
+!Results/Checkpoints/*_final.pth

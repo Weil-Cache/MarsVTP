@@ -1,0 +1,20 @@
+{
+  "Analcime": {
+    "text prompt": "Characterized by a flat reflectance curve, the 1.91 µm rounded plunge is twice as deep as the 1.41 µm feature, unlike montmorillonite where the 2.20 µm band dominates."
+  },
+  "Plagioclase": {
+    "text prompt": "Displaying a flat continuum, the 1.25 µm rounded hump is deeper than the 0.50 µm sharp notch, unlike pyroxene with a stronger 1.00 µm absorption."
+  },
+  "Prehnite": {
+    "text prompt": "The reflectance shows a flat continuum, unlike epidote, with a 2.34 µm asymmetric tail sharper than the 1.48 µm rounded feature and a deeper longwave plunge."
+  },
+  "High-Ca Pyroxene": {
+    "text prompt": "A dominant flat-spectrum signature contains a 1.05 µm steep plunge twice as deep as the 2.35 µm asymmetric tail, unlike olivine with only a single shortwave band."
+  },
+  "Serpentine": {
+    "text prompt": "Unlike talc, the reflectance displays a 2.32 µm V-shaped notch three times deeper than the 1.40 µm plateau, revealing a shifted asymmetric longwave response."
+  },
+  "Margarite": {
+    "text prompt": "With a prominent flat continuum, the 2.20 µm sharp notch is deeper and narrower than the 1.40 µm feature, unlike muscovite with a less isolated longwave structure."
+  }
+}
